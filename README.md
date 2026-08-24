@@ -21,6 +21,9 @@ For example, at Linux command prompt:
 $ (23 – 8) *3+ 28/4
 52
 $
+```
+
+---
 ## Set-2
 
 ### 3. Sorting Algorithms
@@ -59,7 +62,7 @@ You do not need any stack.
 You do not need dividing and conquering the task.
 
 This should be a **bottom-up approach** of solving the problem.
-
+---
 ## Set-3
 
 ### 6. Circular Queue
@@ -143,7 +146,7 @@ Write a function to identify the largest and smallest cycles in a given:
 
 - Directed graph
 - Undirected graph
-
+---
 ## Set-6
 
 ### 16. Bellman-Ford Algorithm
@@ -257,7 +260,8 @@ Implement Graham scan algorithm or Jarvis March algorithm to find a convex hull 
 
 ```text
 (x1, y1), (x2, y2), …, (xn, yn)
-
+```
+---
 ## Set-10
 
 ### 35. Project: Java Based JEES
